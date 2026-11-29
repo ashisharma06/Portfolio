@@ -66,9 +66,9 @@ Leave any URL empty if you do not want that link to render.
 3. Vercel auto-detects the **Next.js** framework. Keep the default build command (`npm run build`) and output directory; no configuration changes are needed.
 4. Click **Deploy**.
 
-**No environment variables are required.** Vercel provides its deployment URL automatically, which is used for canonical URLs, Open Graph metadata, `sitemap.xml`, and `robots.txt`.
+**No environment variables are required.** Canonical URLs, Open Graph metadata, `sitemap.xml`, and `robots.txt` use the production site origin defined in [`lib/site.ts`](lib/site.ts): `https://ashishsharma-dev.vercel.app`.
 
-If you later connect a custom domain and want canonical/Open Graph URLs to use that exact domain instead of the deployment URL, you can optionally set `NEXT_PUBLIC_SITE_URL` to the domain origin. A basic deploy does not need it.
+If the site moves to another domain, update `siteUrl` in `lib/site.ts`. That keeps metadata, canonical URLs, the sitemap, and robots metadata consistent.
 
 ## License
 

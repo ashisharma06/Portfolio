@@ -14,6 +14,7 @@ const swatches = [
 
 export const metadata: Metadata = {
   title: "Styleguide | The Ashish Dispatch",
+  alternates: { canonical: "/styleguide" },
   robots: { index: false, follow: false },
 };
 
