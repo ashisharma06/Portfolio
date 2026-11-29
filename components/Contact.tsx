@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { profile } from "@/content/data";
 import { Label } from "@/components/ui/Label";
+import { ResumeLink } from "@/components/ResumeLink";
 import { Stamp } from "@/components/ui/Stamp";
 
 const rows = [
@@ -113,15 +114,7 @@ export function Contact() {
         ))}
       </ul>
 
-      <div className="mt-10">
-        <a
-          href="/resume.pdf"
-          download
-          className="inline-block border-2 border-ink bg-paper px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ink shadow-[4px_4px_0_0_#111111] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
-        >
-          Download resume ↗
-        </a>
-      </div>
+      <ResumeLink className="mt-10" />
     </div>
   );
 }

@@ -8,12 +8,23 @@ export function Footer() {
           © 2026 {profile.name} · Set in Fraunces &amp; JetBrains Mono · Printed
           on Vercel
         </p>
-        <a
-          href="#top"
-          className="self-start border-b-2 border-ink hover:border-signal-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
-        >
-          Back to top ↑
-        </a>
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 self-start">
+          <a
+            href="/Ashish_Sharma_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View Ashish Sharma's resume (PDF, opens in a new tab)"
+            className="border-b-2 border-ink hover:border-signal-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+          >
+            Resume ↗
+          </a>
+          <a
+            href="#top"
+            className="border-b-2 border-ink hover:border-signal-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+          >
+            Back to top ↑
+          </a>
+        </div>
       </div>
     </footer>
   );

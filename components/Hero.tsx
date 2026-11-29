@@ -10,6 +10,7 @@ import {
   projects,
   summary,
 } from "@/content/data";
+import { ResumeLink } from "@/components/ResumeLink";
 import { Label } from "@/components/ui/Label";
 import { Stamp } from "@/components/ui/Stamp";
 
@@ -227,19 +228,20 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="mt-10 flex flex-wrap gap-4">
+      <div className="mt-10 flex flex-wrap items-start gap-4">
         <a
           href="#work"
-          className="border-2 border-ink bg-paper px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ink shadow-[4px_4px_0_0_#111111]"
+          className="inline-flex min-h-11 items-center border-2 border-ink bg-paper px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ink shadow-[4px_4px_0_0_#111111]"
         >
           View work
         </a>
         <a
           href="#contact"
-          className="border-2 border-ink bg-paper px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ink shadow-[4px_4px_0_0_#111111]"
+          className="inline-flex min-h-11 items-center border-2 border-ink bg-paper px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-ink shadow-[4px_4px_0_0_#111111]"
         >
           Get in touch
         </a>
+        <ResumeLink />
       </div>
     </div>
   );

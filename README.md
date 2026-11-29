@@ -41,7 +41,7 @@ The exported types at the top of `content/data.ts` describe each shape. If you a
 
 Project links are intentionally hidden while their URL is an empty string. Fill in a URL to make the “Live” or “GitHub” link appear. The remaining placeholders are listed below.
 
-The “Download resume” button points to `/resume.pdf`. Add your PDF at `public/resume.pdf`.
+The “VIEW RESUME ↗” button points to `/Ashish_Sharma_Resume.pdf`, opens it in a new tab, and sits beside a separate “Download PDF” link. Add your PDF at `public/Ashish_Sharma_Resume.pdf`. `next.config.ts` serves it inline as a PDF with revalidation headers.
 
 Design tokens (paper, ink, signal, muted) are in [`app/globals.css`](app/globals.css). Components live in [`components/`](components/). The temporary design specimen sheet is available at `/styleguide` and is excluded from search engines.
 
